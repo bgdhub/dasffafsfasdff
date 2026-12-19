@@ -1,5 +1,5 @@
 --[[
-    Liquid Glass UI Library for TeddyHub
+    Liquid Glass UI Library for BgdHub
     - Animation chuyển tab (slide + fade)
     - Kéo thả cửa sổ
     - Thu nhỏ / đóng mở
@@ -77,7 +77,7 @@ end
 function LiquidUI.CreateMain(opts)
     opts = opts or {}
     local self = setmetatable({}, LiquidUI)
-    self.Title = opts.Title or "TeddyHub"
+    self.Title = opts.Title or "BgdHub"
     self.Desc = opts.Desc or ""
     self.Pages = {}
     self.CurrentPage = nil
@@ -90,7 +90,7 @@ function LiquidUI.CreateMain(opts)
 
     -- ScreenGui
     local screen = Create("ScreenGui", {
-        Name = "TeddyHub_LiquidUI",
+        Name = "BgdHub_LiquidUI",
         ResetOnSpawn = false,
         ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
         IgnoreGuiInset = true,
